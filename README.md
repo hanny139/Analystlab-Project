@@ -42,7 +42,7 @@ intelligence tool that supports data-driven retention strategy.
 - `/Dashboard_Documentation.pdf`
 
 ## 👤 Author
-[Your Name] | Data Analytics Intern @ AnalystLab Africa
-[LinkedIn Profile] | [X/Twitter Profile]
+Hanat,  Data Analytics Intern @ AnalystLab Africa
+www.linkedin.com/in/lukmon-hanat | https://x.com/LukmonHanat
 
 #AnalystLabAfrica #PowerBI #DataAnalytics
